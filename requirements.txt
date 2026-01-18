@@ -1,0 +1,7 @@
+# Core dependencies for Breast Cancer Classification project
+scikit-learn==1.3.2
+streamlit==1.28.1
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.6.0
+seaborn>=0.12.0
